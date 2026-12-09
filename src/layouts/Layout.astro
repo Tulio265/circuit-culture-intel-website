@@ -1,0 +1,113 @@
+---
+import '../styles/global.css';
+
+const { title, description, current } = Astro.props;
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <meta name="theme-color" content="#101B2D" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Circuit Culture Intelligence" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <script is:inline>
+      (function () {
+        var d = document.documentElement;
+        d.classList.add('js');
+        if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+          d.classList.add('motion');
+          setTimeout(function () {
+            if (!window.__motionReady) d.classList.add('motion-failed');
+          }, 3000);
+        }
+      })();
+    </script>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="progress" aria-hidden="true"></div>
+    <a class="skip" href="#main">Skip to content</a>
+
+    <header class="site-header">
+      <div class="wrap">
+        <a class="brand" href="/" aria-label="Circuit Culture Intelligence home">
+          <img src="/logo-mark.svg" alt="" width="40" height="40" />
+          <span class="brand-text">CIRCUIT CULTURE<span>INTELLIGENCE</span></span>
+        </a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+        <nav class="nav" id="site-nav" aria-label="Main">
+          <a href="/" aria-current={current === 'home' ? 'page' : undefined}>Home</a>
+          <a href="/about/" aria-current={current === 'about' ? 'page' : undefined}>About</a>
+          <a href="/services/" aria-current={current === 'services' ? 'page' : undefined}>Services</a>
+          <a href="/our-work/" aria-current={current === 'work' ? 'page' : undefined}>Our Work</a>
+          <a href="/contact/" aria-current={current === 'contact' ? 'page' : undefined}>Contact</a>
+          <a class="btn" href="https://wa.me/265992121872?text=Hello%20Circuit%20Culture%2C%20I%27d%20like%20to%20discuss%20an%20idea." target="_blank" rel="noopener">WhatsApp us</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <slot />
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap">
+        <div class="footer-grid">
+          <div>
+            <a class="brand" href="/" aria-label="Circuit Culture Intelligence home">
+              <img src="/logo-mark-light.svg" alt="" width="40" height="40" />
+              <span class="brand-text">CIRCUIT CULTURE<span>INTELLIGENCE</span></span>
+            </a>
+            <p style="margin-top:16px;">Technology. Automation. Business Solutions.</p>
+            <p>Registered business, Malawi.</p>
+          </div>
+          <div>
+            <h3>Explore</h3>
+            <ul>
+              <li><a href="/about/">About</a></li>
+              <li><a href="/services/">Services</a></li>
+              <li><a href="/our-work/">Our Work</a></li>
+              <li><a href="/contact/">Contact</a></li>
+            </ul>
+          </div>
+          <div>
+            <h3>Get in touch</h3>
+            <ul>
+              <li><a href="https://wa.me/265992121872" target="_blank" rel="noopener">WhatsApp: +265 992 121 872</a></li>
+              <li><a href="mailto:circuitculture.intelligence@gmail.com">circuitculture.intelligence@gmail.com</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <span>&copy; 2026 Circuit Culture Intelligence. All rights reserved.</span>
+          <span>Have an idea? Let's build it.</span>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      import '../scripts/motion.js';
+
+      const toggle = document.querySelector('.menu-toggle');
+      const nav = document.getElementById('site-nav');
+      if (toggle && nav) {
+        toggle.addEventListener('click', () => {
+          const open = nav.classList.toggle('open');
+          toggle.setAttribute('aria-expanded', String(open));
+        });
+      }
+    </script>
+  </body>
+</html>

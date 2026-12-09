@@ -1,16 +1,187 @@
 ---
+import Layout from '../layouts/Layout.astro';
 ---
 
-<html lang="en">
-	<head>
-		<meta charset="utf-8" />
-		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-		<link rel="icon" href="/favicon.ico" />
-		<meta name="viewport" content="width=device-width" />
-		<meta name="generator" content={Astro.generator} />
-		<title>Astro</title>
-	</head>
-	<body>
-		<h1>Astro</h1>
-	</body>
-</html>
+<Layout
+  title="Circuit Culture Intelligence | Technology. Automation. Business Solutions."
+  description="Circuit Culture Intelligence turns everyday business challenges into practical digital solutions: automation, payments, data collection, custom systems, websites and dashboards."
+  current="home"
+>
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="eyebrow">Technology. Automation. Business Solutions.</p>
+        <h1>Good ideas deserve smarter solutions.</h1>
+        <p class="lead">
+          We turn everyday business challenges into practical digital tools for businesses, NGOs, schools and growing organisations.
+        </p>
+        <div class="btn-row">
+          <a class="btn" href="https://wa.me/265992121872?text=Hello%20Circuit%20Culture%2C%20I%27d%20like%20to%20discuss%20an%20idea." target="_blank" rel="noopener">Message us on WhatsApp</a>
+          <a class="btn ghost" href="/services/">See our services</a>
+        </div>
+      </div>
+
+      <figure class="hero-art" style="margin:0;">
+        <svg viewBox="0 0 420 330" role="img" aria-label="A payment flows into your business: order received, payment confirmed, stock updated, record saved">
+          <g class="link" fill="none" stroke="#101B2D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path class="line" d="M210 74 V106" />
+            <path class="head" d="M205 100 L210 108 L215 100" stroke="#2563EB" />
+          </g>
+          <g class="link" fill="none" stroke="#101B2D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path class="line" d="M210 160 V192" />
+            <path class="head" d="M205 186 L210 194 L215 186" stroke="#2563EB" />
+          </g>
+          <g class="link" fill="none" stroke="#101B2D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path class="line" d="M210 246 V268" />
+            <path class="head" d="M205 262 L210 270 L215 262" stroke="#2563EB" />
+          </g>
+          <g font-family="Inter, Arial, sans-serif" font-size="15" font-weight="600" fill="#101B2D" text-anchor="middle">
+            <g class="node">
+              <rect class="box" x="90" y="22" width="240" height="52" rx="10" fill="#fff" stroke="#CBD5E1" stroke-width="1.5" />
+              <text x="210" y="54">Order received</text>
+            </g>
+            <g class="node">
+              <rect class="box" x="90" y="108" width="240" height="52" rx="10" fill="#fff" stroke="#2563EB" stroke-width="2" />
+              <text x="210" y="140" fill="#2563EB">Payment confirmed</text>
+            </g>
+            <g class="node">
+              <rect class="box" x="90" y="194" width="240" height="52" rx="10" fill="#fff" stroke="#CBD5E1" stroke-width="1.5" />
+              <text x="210" y="226">Stock updated</text>
+            </g>
+            <g class="node">
+              <rect class="box" x="90" y="270" width="240" height="52" rx="10" fill="#fff" stroke="#CBD5E1" stroke-width="1.5" />
+              <text x="210" y="302">Sale recorded</text>
+            </g>
+          </g>
+          <circle class="dot" cx="210" cy="74" r="5" fill="#2563EB" opacity="0" />
+        </svg>
+        <figcaption>One connected flow, from the customer's order to your records.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="alt">
+    <div class="wrap">
+      <div class="section-head" data-reveal>
+        <p class="eyebrow">Sound familiar?</p>
+        <h2>Your business may be working harder than it should.</h2>
+        <p class="lead">You don't always need more people, more paperwork or more spreadsheets. Often you need better systems.</p>
+      </div>
+      <ul class="problems" data-stagger>
+        <li>Orders and approvals handled by hand</li>
+        <li>Stock and sales tracked in separate spreadsheets</li>
+        <li>Field information collected on paper</li>
+        <li>Not sure how to start accepting Mobile Money or bank payments</li>
+        <li>Information scattered across different tools</li>
+        <li>Reports that take days to put together</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="section-head" data-reveal>
+        <p class="eyebrow">What we build</p>
+        <h2>Practical digital solutions, built around how you work.</h2>
+      </div>
+      <div class="grid three" data-stagger>
+        <article class="card">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12a8 8 0 0 1 14-5l2 2M20 4v5h-5M20 12a8 8 0 0 1-14 5l-2-2M4 20v-5h5" /></svg>
+          <h3>Business Automation</h3>
+          <p>Orders, notifications, approvals and reports that run without constant manual work.</p>
+        </article>
+        <article class="card">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="4" width="14" height="17" rx="2" /><path d="M9 4V3h6v1M9 11h6M9 15h4" /></svg>
+          <h3>Digital Data Collection</h3>
+          <p>Surveys, assessments and field data systems, replacing paper with accurate digital records.</p>
+        </article>
+        <article class="card">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2" /><path d="M8 20h8M12 16v4" /></svg>
+          <h3>Custom Business Systems</h3>
+          <p>Point-of-sale, inventory, sales and management systems made for your operation.</p>
+        </article>
+        <article class="card">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2" /><path d="M3 9h18" /></svg>
+          <h3>Websites and Applications</h3>
+          <p>Business websites, web applications and customer portals that work well on any phone.</p>
+        </article>
+        <article class="card">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5z" /><path d="M6 11v5c0 1.5 3 3 6 3s6-1.5 6-3v-5" /></svg>
+          <h3>School and Student Portals</h3>
+          <p>Online registration, student management and institutional websites for schools and training centres.</p>
+        </article>
+        <article class="card">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 20h18M6 20v-7M12 20V5M18 20v-10" /></svg>
+          <h3>Data and Business Intelligence</h3>
+          <p>Dashboards and reports that turn your records into clear information for better decisions.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt">
+    <div class="wrap feature">
+      <div data-reveal>
+        <p class="eyebrow">Accept digital payments</p>
+        <h2>Let Circuit Culture be your outsourced IT department.</h2>
+        <p class="lead">
+          Thinking of accepting Mobile Money or bank payments? Most businesses don't have a technical person, and that is where it gets complicated.
+        </p>
+        <p>
+          Whether you run an online store, a shop, a bar or a restaurant, we manage the technical side for you, so you can focus on taking care of your customers.
+        </p>
+        <p class="note">
+          Merchant approval, fees and compliance requirements remain with each payment provider. We guide you through the process and handle the technical work.
+        </p>
+        <div class="btn-row">
+          <a class="btn" href="/contact/">Talk to us about payments</a>
+        </div>
+      </div>
+      <ol class="steps">
+        <li>Provider engagement<small>We help you approach the right provider and understand what you need.</small></li>
+        <li>Requirements and onboarding<small>We gather what is needed and coordinate your application.</small></li>
+        <li>Development<small>We connect payments to your shop, site or system.</small></li>
+        <li>Testing and deployment<small>We check everything works before you go live.</small></li>
+        <li>Ongoing support<small>We stay available to keep things running.</small></li>
+      </ol>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="section-head" data-reveal>
+        <p class="eyebrow">Who we work with</p>
+        <h2>Built for organisations like yours.</h2>
+      </div>
+      <div class="grid four" data-stagger>
+        <div class="card">
+          <h3>Small and medium businesses</h3>
+          <p>Shops, wholesalers, restaurants, bars, distributors and service providers.</p>
+        </div>
+        <div class="card">
+          <h3>NGOs and development organisations</h3>
+          <p>Teams collecting field data, managing programmes or tracking impact.</p>
+        </div>
+        <div class="card">
+          <h3>Schools and training centres</h3>
+          <p>Institutions that want simpler registration, records and communication.</p>
+        </div>
+        <div class="card">
+          <h3>Entrepreneurs and growing organisations</h3>
+          <p>Founders and teams ready to move their operations online.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta">
+    <div class="wrap" data-stagger>
+      <h2>Have an idea? Let's build it.</h2>
+      <p>Tell us what you're trying to solve. We will help you find the right digital solution.</p>
+      <div class="btn-row">
+        <a class="btn" href="https://wa.me/265992121872?text=Hello%20Circuit%20Culture%2C%20I%27d%20like%20to%20discuss%20an%20idea." target="_blank" rel="noopener">Message us on WhatsApp</a>
+        <a class="btn ghost" href="mailto:circuitculture.intelligence@gmail.com">Send us an email</a>
+      </div>
+    </div>
+  </section>
+</Layout>
